@@ -65,7 +65,7 @@ Honeydew and Alph water give Immortality.
 * Non-poisonous ingredient
 * Can't be distinguished without ability
 * Minor addiction relief
-* Can be used to craft medicine
+* Can be used to craft elixir
 
 ### General Tso's Nightshade
 * Poisonous ingredient
@@ -75,11 +75,11 @@ Honeydew and Alph water give Immortality.
 ### Dark Poppy
 * Non-poisonous ingredient
 * Moderate addiction relief
-* Can be used to craft medicine
+* Can be used to craft elixir
 
 ### Alcohol
 * Moderate addiction relief
-* Can be used to craft medicine
+* Can be used to craft elixir
 * Moderate Strength and Health recovery
 * Minor Agility and Intelligence loss
 
@@ -140,7 +140,7 @@ Honeydew and Alph water give Immortality.
 * Damages Strength and Intelligence and Agility
 * Temporarily relieves addiction
  
-### Medical kit
+### Medical Elixir
 * Full Heath and Strength and Intelligence and Agility recovery
 * Removes poison
   
