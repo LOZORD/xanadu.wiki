@@ -3,7 +3,8 @@
 ## Weapons
 ### Revolver
 * 6 shots per reload
-* Shot only continues for a small distance
+* 2-room maximum distance
+* Greater accuracy for closer targets than Rifle
 
 ### Revolver bullets
 * Required by Revolver
@@ -11,7 +12,8 @@
 
 ### Rifle
 * 10 shots per reload
-* Shot continues for a long distance
+* 3-room maximum distance
+* Greater accuracy for farther targets than Revolver
 
 ### Rifle bullets
 * Required by Rifle
@@ -19,15 +21,16 @@
 
 ### Pickaxe
 * Mines very quickly
-* Does medium H2H damage
+* Does medium melee damage
  
 ### Knife
-* Mines slowly
-* Does large H2H damage
+* Mines slowly (twice as slow as pickaxe)
+* Does large melee damage
+* Can be used for scalping and carving
 
 ### Dynamite
-* Kills everything in a radius
-* On a timer
+* Kills/destroys everything in a 1-room radius
+* On a timer (2 turns)
 
 ## Food (Consumables)
 Only some classes can cook food.
@@ -37,22 +40,25 @@ All solid food gives Health, too.
 Honeydew and Alph water give Immortality.
 
 ### Raw meat
-* Minimum recovery
+* Minimum Health and Strength recovery
 
 ### Cooked meat
-* Medium recovery
- 
+* Moderate Health, Strength, and Intelligence recovery
+
 ### Stew
 * Made of meat + plant + water
-* Maximum recovery
-* Takes on properties of ingredients
+* Maximum for all stats 
+* Takes on properties of ingredients (e.g. addition, poisoning)
 
 ### Water
+* Minimum Strength and Agility recovery
 
 ### Alph water
+* Moderate Strength and Agility recovery
 * Gives Immortality
 
 ### Honeydew
+* Maximum Strength, Intelligence, and Agility recovery
 * Gives Immortality
 
 ### Cave Leaf
@@ -71,27 +77,38 @@ Honeydew and Alph water give Immortality.
 * Moderate addiction relief
 * Can be used to craft medicine
 
+### Alcohol
+* Moderate addiction relief
+* Can be used to craft medicine
+* Moderate Strength and Health recovery
+* Minor Agility and Intelligence loss
+
 ## Tools
 
-### Water jug
-* For carrying water
+### Jug
+* For carrying Water/Alph water/Alcohol
+* Contains 5 "drinks"
   
 ### Food box
-* For carrying food
-  
+* For carrying stacks of a food (including stew)
+
 ### Torch/lantern
-* For extending line of sight
-* Must be relit using matches or crafted
+* For extending line of sight (+1 for all classes)
+* Must be relit using matches after a duration
+* Can be crafted
+* Visible to players and beasts
+* Can light animals on fire (including players)
   
 ### Camp supplies
 * For resting, smithing, and cooking
+* Unlimited number of uses
   
 ### Blacksmith tools
-* 1/2 repair out of camp
-* Full repair in camp
- 
+* 1/2 repair when used outside of camp
+* Full repair when used inside camp
+
 ### Rope ladder
-* For climbing vertically
+* Used for leaving non-initial passage room
   
 ### Matches
 * Single use
@@ -102,7 +119,7 @@ Honeydew and Alph water give Immortality.
 ### Map
 * Auto-updated as Player travels
 * Can be given away
-* All Players start with map (maybe?)
+* All Players start with map (may be blank)
 
 ### E-W Translation book
 * Player holding this book can automatically translate between E-W
@@ -114,21 +131,21 @@ Honeydew and Alph water give Immortality.
 
 ### Morphine
 * Full health recovery, unless poisoned
-* Damages Strength and Intelligence
+* Damages Strength and Intelligence and Agility
 * Contains opium
 * Temporarily relieves addiction
   
 ### Opium
 * Medium Health recovery
-* Damages Strength and Intelligence
+* Damages Strength and Intelligence and Agility
 * Temporarily relieves addiction
  
 ### Medical kit
-* Full Heath and Strength and Intelligence recovery
+* Full Heath and Strength and Intelligence and Agility recovery
 * Removes poison
   
 ### Poison
-* Exponential saps all Stats
+* Exponentially saps all Stats
 * Player is not notified if they are poisoned
   
 ### Poison antidote
@@ -146,12 +163,13 @@ Honeydew and Alph water give Immortality.
   
 ### Scalp
 * Associated player name/id
+* Stackable (i.e. all in the same inventory slot)
   
 ### Beast Corpse
-* Appears after killing a beast
+* Appears after killing a beast (cannot be added to inventory)
   
 ### Human Corpse
-* Appears after killing a human
+* Appears after killing a human (cannot be added to inventory)
   
 ### Bag
 * An item that is used to contain other items
