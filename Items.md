@@ -32,7 +32,7 @@
 * Kills/destroys everything in a 1-room radius
 * On a timer (2 turns)
 
-## Food (Consumables)
+## Food (Ingestibles)
 Only some classes can cook food.
 All food can be poisoned.
 All food gives Strength.
