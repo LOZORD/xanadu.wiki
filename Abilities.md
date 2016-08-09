@@ -23,7 +23,7 @@ Below is a table for abilities and their stat requirement. The maximum value for
 | Medium Heal | 10 | 40 | 0 | 10 | n/a |
 | Full Heal | 20 | 50 | 0 | 10 | n/a |
 | Easy Craft | 0 | 20 | 20 | 20 | n/a |
-| Medium Craft | 0 | 30 | 20 | 30 | n/a |
+| Medium Craft | 0 | 400 | 20 | 20 | n/a |
 | Difficult Craft | 0 | 40 | 20 | 30 | n/a |
 
 ## Ability Descriptions
