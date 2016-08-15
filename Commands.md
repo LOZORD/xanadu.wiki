@@ -1,4 +1,4 @@
-# Commands
+# Commands (in game)
 
 Being a text-based game, Xanadu receives players' gameplay actions via commands (entered in the left-hand text input).
 
@@ -19,12 +19,28 @@ The following are possible commands in the game.
 ### `go west`
 ### `go east`
 
-## Dueling Commands
+### `evade`
+
+## Attack Commands
+
+### `attack [animal] [weapon] [times]`
+
+### `shoot [animal] [gun] [times]`
+
+### `strike [animal] [melee weapon] [times]`
+
+### `hit [animal] [times]`
 
 ## Messaging Commands
 
-### `:to <player> <msg>`
-### `:say <msg>`
-### `:shout [msg]`
+### `/t [players...] message`
+
+### `/w [player] message`
+
+### `/s message`
 
 ## Meta Commands
+
+## Miscellaneous Commands
+
+### `taunt`
