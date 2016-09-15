@@ -41,6 +41,18 @@ The following are possible commands in the game.
 
 ## Meta Commands
 
+### `ready [c[lass]=CLASS_NAME] [a[llegiance]=ALLEGIANCE] [m[odifiers]=number]`
+
+Players are automatically placed in a lobby when they go to the client webpage (assuming the game hasn't started).
+The lobby is the default player context where players are free to chat and once they choose a name, may indicate that they are ready to play.
+
+The `ready` command has 3 __optional__ components: players can choose their character class, allegiance, and how many modifiers they want randomly assigned.
+
+If any component is left out, it will default to the following values:
+- Class ➡️ Randomly chosen
+- Allegiance ➡️ Randomly chosen
+- # Modifiers ➡️ Game's default configured minimum number of modifiers (_usually_ 0)
+
 ## Miscellaneous Commands
 
 ### `taunt`
