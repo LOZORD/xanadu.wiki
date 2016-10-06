@@ -2,7 +2,7 @@
 
 ## General Information
 
-Xanadu is a multi-user dungeon game designed and created by Leo [LOZORD](https://github.com/lozord) Rudberg while he was in [college](www.cs.wisc.edu) and hacking in the [UPL](http://uw-upl.github.io). Others helped too (be sure to check out the contributors)!
+Xanadu is a multi-user dungeon game designed and created by Leo [LOZORD](https://github.com/lozord) Rudberg while he was in [college](http://www.cs.wisc.edu) and hacking in the [UPL](http://uw-upl.github.io). Others helped too (be sure to check out the contributors)!
 
 ## Running the Game
 
